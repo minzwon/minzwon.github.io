@@ -1,42 +1,458 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minz Won</title>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/showdown/2.0.3/showdown.min.js"></script>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 600px;
-            margin: 40px auto;
-            line-height: 1.6;
-            padding: 20px;
-        }
-        a {
-            color: #0077cc;
-            text-decoration: none;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Minz Won, music research scientist and record collector. Career, publications, and DJ mixes.">
+  <title>Minz Won</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="content"></div>
-    <script>
-        const markdownContent = `### Minz Won
-Research scientist at [Suno](https://suno.com/) / Record collector
+  <header id="top">
+    <div class="profile-heading">
+      <img class="profile-photo" src="assets/minz-profile.jpg" alt="" width="104" height="104">
+      <div class="profile-text">
+        <h1>Minz Won</h1>
+        <p class="intro">Research scientist at <a href="https://suno.com/">Suno</a> / record collector</p>
+      </div>
+    </div>
+    <ul class="bio-list">
+      <li>Helping people create and discover music</li>
+      <li>House head, jazz cat, culer, and cheesehead</li>
+      <li>Catching waves 🏄🏽‍♂️</li>
+    </ul>
+    <p class="links">
+      <a href="mailto:minz@suno.com">Email</a>
+      <a href="https://scholar.google.com/citations?user=x5rArQMAAAAJ">Google Scholar</a>
+      <a href="https://github.com/minzwon">GitHub</a>
+      <a href="https://www.linkedin.com/in/minzwon/">LinkedIn</a>
+    </p>
+    <nav class="links" aria-label="On this page">
+      <a href="#career">Career &amp; education</a>
+      <a href="#publications">Publications</a>
+      <a href="#music">Music</a>
+    </nav>
+  </header>
 
-- Enhancing music creation and listening experiences
-- PhD in Music Informatics [[scholar](https://scholar.google.com/citations?user=x5rArQMAAAAJ&hl=en&oi=ao)]
-- House head / jazz cat [[music](https://linktr.ee/minzwon)]
-- Culer / cheesehead
-- Worked or interned at Kakao, Naver, Pandora, Adobe, and TikTok [[linkedin](https://www.linkedin.com/in/minzwon/)]
-- Born in Wisconsin, grew up in Seoul, and lived in Kyoto, Barcelona, Oakland, Los Angeles, and Santa Clara—now based in Boston
-- Catching waves 🏄🏽‍♂️
-- Email: [minz@suno.com](mailto:minz@suno.com)`;
-        
-        var converter = new showdown.Converter();
-        document.getElementById("content").innerHTML = converter.makeHtml(markdownContent);
-    </script>
+  <main>
+    <section id="career" aria-labelledby="career-title">
+      <h2 id="career-title">Career &amp; education</h2>
+      <ol class="timeline">
+        <li>
+          <div class="timeline-row">
+            <span class="date">2023–present</span>
+            <span class="logo"><img src="assets/suno.svg" alt="" width="48" height="36"></span>
+            <div>
+              <h3>Suno</h3>
+              <p class="meta">Senior Research Scientist</p>
+            </div>
+            <p class="timeline-description">Generative modeling for music</p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-row">
+            <span class="date">2021–2023</span>
+            <span class="logo"><img src="assets/tiktoks.png" alt="" width="48" height="36"></span>
+            <div>
+              <h3>TikTok / ByteDance</h3>
+              <p class="meta">Research Scientist</p>
+            </div>
+            <p class="timeline-description">Research on music representation learning, classification, recommendation, transcription, and source separation</p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-row">
+            <span class="date">2018–2022</span>
+            <span class="logo"><img src="assets/upf.jpeg" alt="" width="48" height="36"></span>
+            <div>
+              <h3>Universitat Pompeu Fabra</h3>
+              <p class="meta">PhD · Music Technology Group<br>Advisors: Xavier Serra and Horacio Saggion</p>
+            </div>
+            <p class="timeline-description">I studied representation learning for music classification and retrieval. I believe in scalability. I pursued research at scale through five industry internships during my PhD.</p>
+          </div>
+          <ul class="timeline-sublist">
+            <li>
+              <div class="timeline-row">
+                <span class="date">2021</span>
+                <span class="logo"><img src="assets/tiktoks.png" alt="" width="48" height="36"></span>
+                <div><h4>TikTok / ByteDance</h4><p class="meta">Research Intern</p></div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-row">
+                <span class="date">2020</span>
+                <span class="logo"><img src="assets/adobes.png" alt="" width="48" height="36"></span>
+                <div><h4>Adobe</h4><p class="meta">Research Collaboration</p></div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-row">
+                <span class="date">2019</span>
+                <span class="logo"><img src="assets/pandora.png" alt="" width="48" height="36"></span>
+                <div><h4>Pandora</h4><p class="meta">Research Intern</p></div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-row">
+                <span class="date">2018</span>
+                <span class="logo"><img src="assets/naver.png" alt="" width="48" height="36"></span>
+                <div><h4>Naver</h4><p class="meta">Research Intern</p></div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-row">
+                <span class="date">2017</span>
+                <span class="logo"><img src="assets/kakao.png" alt="" width="48" height="36"></span>
+                <div><h4>Kakao</h4><p class="meta">Research Intern</p></div>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <div class="timeline-row">
+            <span class="date">2016–2017</span>
+            <span class="logo"><img src="assets/upf.jpeg" alt="" width="48" height="36"></span>
+            <div>
+              <h3>Universitat Pompeu Fabra</h3>
+              <p class="meta">MS · Sound and Music Computing</p>
+            </div>
+            <p class="timeline-description">I went deeper into music information retrieval and deep learning. My thesis examined what features deep learning models learn from electronic music.</p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-row">
+            <span class="date">2016</span>
+            <span class="logo"><img src="assets/spoqa.png" alt="" width="48" height="36"></span>
+            <div>
+              <h3>Spoqa</h3>
+              <p class="meta">Research Scientist</p>
+            </div>
+            <p class="timeline-description">Store recommendations and ad targeting based on customer spending patterns</p>
+          </div>
+        </li>
+        <li>
+          <div class="timeline-row">
+            <span class="date">2013–2015</span>
+            <span class="logo"><img src="assets/snu.png" alt="" width="48" height="36"></span>
+            <div>
+              <h3>Seoul National University</h3>
+              <p class="meta">MS · Digital Contents and Information Studies</p>
+            </div>
+            <p class="timeline-description">I researched interfaces that make music easy for anyone to control. I built prototypes using Pure Data, Max/MSP, Ableton Live, OpenCV, openFrameworks, and Arduino.</p>
+          </div>
+          <ul class="timeline-sublist">
+            <li>
+              <div class="timeline-row">
+                <span class="date">2014</span>
+                <span class="logo"><img src="assets/iamass.png" alt="" width="48" height="36"></span>
+                <div><h4>Institute of Advanced Media Arts and Sciences</h4><p class="meta">Research Intern</p></div>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <div class="timeline-row">
+            <span class="date">2005–2013</span>
+            <span class="logo"><img src="assets/sogang.png" alt="" width="48" height="36"></span>
+            <div><h3>Sogang University</h3><p class="meta">BS · Electronic Engineering</p></div>
+          </div>
+          <ul class="timeline-sublist">
+            <li>
+              <div class="timeline-row">
+                <span class="date">2012</span>
+                <span class="logo"><img src="assets/snu.png" alt="" width="48" height="36"></span>
+                <div><h4>Seoul National University</h4><p class="meta">Research Intern</p></div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-row">
+                <span class="date">2008–2010</span>
+                <span class="logo"><img src="assets/rokas.jpeg" alt="" width="48" height="36"></span>
+                <div><h4>Republic of Korea Army</h4><p class="meta">Military Service · Sergeant</p></div>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-row">
+                <span class="date">2007</span>
+                <span class="logo"><img src="assets/kyoto-art-design.svg" alt="" width="48" height="36"></span>
+                <div><h4>Kyoto University of Art and Design</h4><p class="meta">Japanese Language Studies · Language School</p></div>
+              </div>
+            </li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <h3 class="publication-group" id="first-author-title">First-author work</h3>
+      <ul class="entries" aria-labelledby="first-author-title">
+        <li>
+          <h3>A Foundation Model for Music Informatics</h3>
+          <p class="meta">Minz Won, Yun-Ning Hung, Duc Le</p>
+          <p class="meta">ICASSP 2024</p>
+          <p class="links"><a href="https://arxiv.org/abs/2311.03318">Paper</a> <a href="https://github.com/minzwon/musicfm">Code</a></p>
+        </li>
+        <li>
+          <h3>Representation Learning for Music Classification and Retrieval: Bridging the Gap Between Natural Language and Music Semantics</h3>
+          <p class="meta">Minz Won</p>
+          <p class="meta">PhD thesis · 2022</p>
+          <p class="links"><a href="https://www.tesisenred.net/handle/10803/674722">Thesis</a> <a href="https://www.youtube.com/watch?v=sq_X2htvHUI">Defense video</a></p>
+        </li>
+        <li>
+          <h3>Emotion Embedding Spaces for Matching Music to Stories</h3>
+          <p class="meta">Minz Won, Justin Salamon, Nicholas J Bryan, Gautham J Mysore, Xavier Serra</p>
+          <p class="meta">ISMIR 2021 · Best Student Paper</p>
+          <p class="links"><a href="https://archives.ismir.net/ismir2021/paper/000097.pdf">Paper</a> <a href="https://github.com/minzwon/text2music-emotion-embedding">Code</a></p>
+        </li>
+        <li>
+          <h3>Semi-supervised Music Tagging Transformer</h3>
+          <p class="meta">Minz Won, Keunwoo Choi, Xavier Serra</p>
+          <p class="meta">ISMIR 2021</p>
+          <p class="links"><a href="https://archives.ismir.net/ismir2021/paper/000096.pdf">Paper</a> <a href="https://github.com/minzwon/semi-supervised-music-tagging-transformer">Code</a></p>
+        </li>
+        <li>
+          <h3>Multimodal Metric Learning for Tag-based Music Retrieval</h3>
+          <p class="meta">Minz Won, Sergio Oramas, Oriol Nieto, Fabien Gouyon, Xavier Serra</p>
+          <p class="meta">ICASSP 2021</p>
+          <p class="links"><a href="https://arxiv.org/abs/2010.16030">Paper</a> <a href="https://youtu.be/neSXEJ5tP2Q">Presentation</a> <a href="https://github.com/minzwon/tag-based-music-retrieval">Code</a></p>
+        </li>
+        <li>
+          <h3>Music Classification: Beyond Supervised Learning, Towards Real-world Applications</h3>
+          <p class="meta">Minz Won, Janne Spijkervet, Keunwoo Choi</p>
+          <p class="meta">ISMIR 2021 tutorial</p>
+          <p class="links"><a href="https://music-classification.github.io/tutorial/landing-page.html">Online book</a></p>
+        </li>
+        <li>
+          <h3>Data-driven Harmonic Filters for Audio Representation Learning</h3>
+          <p class="meta">Minz Won, Sanghyuk Chun, Oriol Nieto, Xavier Serra</p>
+          <p class="meta">ICASSP 2020</p>
+          <p class="links"><a href="https://ccrma.stanford.edu/~urinieto/MARL/publications/ICASSP2020_Won.pdf">Paper</a> <a href="https://youtu.be/BXHEYb_Axus">Presentation</a> <a href="https://github.com/minzwon/data-driven-harmonic-filters">Code</a></p>
+        </li>
+        <li>
+          <h3>Evaluation of CNN-based Automatic Music Tagging Models</h3>
+          <p class="meta">Minz Won, Andres Ferraro, Dmitry Bogdanov, Xavier Serra</p>
+          <p class="meta">SMC 2020</p>
+          <p class="links"><a href="https://arxiv.org/abs/2006.00751">Paper</a> <a href="https://github.com/minzwon/sota-music-tagging-models">Code</a></p>
+        </li>
+        <li>
+          <h3>Visualizing and Understanding Self-attention based Music Tagging</h3>
+          <p class="meta">Minz Won, Sanghyuk Chun, Xavier Serra</p>
+          <p class="meta">ICML 2019, Machine Learning for Music Discovery Workshop · Oral Presentation</p>
+          <p class="links"><a href="https://arxiv.org/abs/1911.04385">Paper</a> <a href="https://slideslive.com/38917439">Presentation</a> <a href="https://github.com/minzwon/self-attention-music-tagging">Code</a></p>
+        </li>
+        <li>
+          <h3>Toward Interpretable Music Tagging with Self-Attention</h3>
+          <p class="meta">Minz Won, Sanghyuk Chun, Xavier Serra</p>
+          <p class="meta">arXiv 2019</p>
+          <p class="links"><a href="https://arxiv.org/abs/1906.04972">Paper</a> <a href="https://github.com/minzwon/self-attention-music-tagging">Code</a></p>
+        </li>
+      </ul>
+      <details>
+        <summary>Other publications</summary>
+        <ul class="entries">
+          <li>
+            <h3>Proceedings of the 3rd Workshop on NLP for Music and Audio (NLP4MusA)</h3>
+            <p class="meta">Anna Kruspe, Sergio Oramas, Elena V. Epure, Mohamed Sordo, Benno Weck, SeungHeon Doh, Minz Won, Ilaria Manco, Gabriel Meseguer-Brocal</p>
+            <p class="meta">NLP4MusA 2024 · Workshop proceedings</p>
+            <p class="links"><a href="https://aclanthology.org/volumes/2024.nlp4musa-1/">Proceedings</a></p>
+          </li>
+          <li>
+            <h3>The Song Describer Dataset: A Corpus of Audio Captions for Music-and-Language Evaluation</h3>
+            <p class="meta">Ilaria Manco, Benno Weck, SeungHeon Doh, Minz Won, Yixiao Zhang, Dmitry Bogdanov, Yusong Wu, Ke Chen, Philip Tovstogan, Emmanouil Benetos, Elio Quinton, György Fazekas, Juhan Nam</p>
+            <p class="meta">arXiv 2023</p>
+            <p class="links"><a href="https://arxiv.org/abs/2311.10057">Paper</a></p>
+          </li>
+          <li>
+            <h3>Mel-Band RoFormer for Music Source Separation</h3>
+            <p class="meta">Ju-Chiang Wang, Wei-Tsung Lu, Minz Won</p>
+            <p class="meta">ISMIR 2023 · Late-Breaking Demo</p>
+            <p class="links"><a href="https://arxiv.org/abs/2310.01809">Paper</a> <a href="https://ismir2023program.ismir.net/lbd_353.html">Poster &amp; video</a></p>
+          </li>
+          <li>
+            <h3>Scaling Up Music Information Retrieval Training with Semi-Supervised Learning</h3>
+            <p class="meta">Yun-Ning Hung, Ju-Chiang Wang, Minz Won, Duc Le</p>
+            <p class="meta">arXiv 2023</p>
+            <p class="links"><a href="https://arxiv.org/abs/2310.01353">Paper</a></p>
+          </li>
+          <li>
+            <h3>Textless Speech-to-Music Retrieval Using Emotion Similarity</h3>
+            <p class="meta">SeungHeon Doh, Minz Won, Keunwoo Choi, Juhan Nam</p>
+            <p class="meta">ICASSP 2023</p>
+            <p class="links"><a href="https://arxiv.org/abs/2303.10539">Paper</a></p>
+          </li>
+          <li>
+            <h3>Toward Universal Text-to-Music Retrieval</h3>
+            <p class="meta">SeungHeon Doh, Minz Won, Keunwoo Choi, Juhan Nam</p>
+            <p class="meta">ICASSP 2023</p>
+            <p class="links"><a href="https://arxiv.org/abs/2211.14558">Paper</a></p>
+          </li>
+          <li>
+            <h3>Jointist: Simultaneous Improvement of Multi-instrument Transcription and Music Source Separation via Joint Training</h3>
+            <p class="meta">Kin Wai Cheuk, Keunwoo Choi, Qiuqiang Kong, Bochen Li, Minz Won, Ju-Chiang Wang, Yun-Ning Hung, Dorien Herremans</p>
+            <p class="meta">arXiv 2023</p>
+            <p class="links"><a href="https://arxiv.org/abs/2302.00286">Paper</a></p>
+          </li>
+          <li>
+            <h3>Modeling beats and downbeats with a time-frequency Transformer</h3>
+            <p class="meta">Yun-Ning Hung, Ju-Chiang Wang, Xuchen Song, Wei-Tsung Lu, and Minz Won</p>
+            <p class="meta">ICASSP 2022</p>
+            <p class="links"><a href="https://ieeexplore.ieee.org/ielx7/9745891/9746004/09747048.pdf">Paper</a></p>
+          </li>
+          <li>
+            <h3>SpecTNT: A Time-frequency Transformer for Music Audio</h3>
+            <p class="meta">Wei-Tsung Lu, Ju-Chiang Wang, Minz Won, Keunwoo Choi, Xuchen Song</p>
+            <p class="meta">ISMIR 2021</p>
+            <p class="links"><a href="https://arxiv.org/abs/2110.09127">Paper</a></p>
+          </li>
+          <li>
+            <h3>Mood Classification using Listening Data</h3>
+            <p class="meta">Filip Korzeniowski, Oriol Nieto, M McCallum, Minz Won, Sergio Oramas, E Schmidt</p>
+            <p class="meta">ISMIR 2020</p>
+            <p class="links"><a href="https://arxiv.org/abs/2010.11512">Paper</a></p>
+          </li>
+          <li>
+            <h3>MediaEval 2019: Emotion and Theme Recognition in Music Using Jamendo</h3>
+            <p class="meta">Dmitry Bogdanov, Alastair Porter, Philip Tovstogan, Minz Won</p>
+            <p class="meta">MediaEval 2019</p>
+            <p class="links"><a href="https://ceur-ws.org/Vol-2670/MediaEval_19_paper_31.pdf">Paper</a> <a href="https://www.youtube.com/watch?v=e_N8Eh_JxH0">Presentation</a></p>
+          </li>
+          <li>
+            <h3>The MTG-Jamendo Dataset for Automatic Music Tagging</h3>
+            <p class="meta">Dmitry Bogdanov, Minz Won, Philip Tovstogan, Alastair Porter, Xavier Serra</p>
+            <p class="meta">ICML 2019, Machine Learning for Music Discovery Workshop</p>
+            <p class="links"><a href="https://repositori.upf.edu/handle/10230/42015">Paper</a> <a href="https://github.com/MTG/mtg-jamendo-dataset">Code</a></p>
+          </li>
+          <li>
+            <h3>Towards Seed-free Music Playlist Generation: Enhancing Collaborative Filtering with Playlist Title Information</h3>
+            <p class="meta">Jaehun Kim, Minz Won, Cynthia CS Liem, Alan Hanjalic</p>
+            <p class="meta">RecSys 2018 Challenge</p>
+            <p class="links"><a href="https://dl.acm.org/doi/10.1145/3267471.3267485">Paper</a></p>
+          </li>
+          <li>
+            <h3>Transfer Learning of Artist Group Factors to Musical Genre Classification</h3>
+            <p class="meta">Jaehun Kim, Minz Won, Xavier Serra, Cynthia CS Liem</p>
+            <p class="meta">WWW 2018 Challenge · Challenge Winner</p>
+            <p class="links"><a href="https://dl.acm.org/doi/abs/10.1145/3184558.3191823">Paper</a></p>
+          </li>
+          <li>
+            <h3>Single and Multi Column Neural Networks for Content-based Music Genre Recognition</h3>
+            <p class="meta">Chang Wook Kim, Jaehun Kim, Kwangsub Kim, Minz Won</p>
+            <p class="meta">MediaEval 2017</p>
+            <p class="links"><a href="https://ceur-ws.org/Vol-1984/Mediaeval_2017_paper_47.pdf">Paper</a></p>
+          </li>
+        </ul>
+      </details>
+      <p><a href="https://scholar.google.com/citations?user=x5rArQMAAAAJ">Full list on Google Scholar</a></p>
+    </section>
+
+    <section id="music" aria-labelledby="music-title">
+      <h2 id="music-title">Music</h2>
+      <ul class="entries music">
+        <li>
+          <a class="music-card" href="https://soundcloud.com/feeling-factor/vol4-by-minzwon" aria-label="Feeling Factor Vol. 4 on SoundCloud">
+            <span class="music-art">
+              <img src="https://i1.sndcdn.com/artworks-8OI98SPzgFUrpdAO-uahQqw-t500x500.jpg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">Feeling Factor Vol. 4</span>
+            <span class="meta">2023 · SoundCloud</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.youtube.com/watch?v=OEQs07Ox3kg" aria-label="MIXMIX TV on YouTube">
+            <span class="music-art">
+              <img src="https://i.ytimg.com/vi/OEQs07Ox3kg/mqdefault.jpg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">MIXMIX TV</span>
+            <span class="meta">2022 · YouTube</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.youtube.com/watch?v=1sMlY_PPLlQ" aria-label="Seoul Community Radio on YouTube">
+            <span class="music-art">
+              <img src="https://i.ytimg.com/vi/1sMlY_PPLlQ/mqdefault.jpg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">Seoul Community Radio</span>
+            <span class="meta">2021 · YouTube</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.youtube.com/watch?v=y4WerNJ5rsw" aria-label="House Nation on YouTube">
+            <span class="music-art">
+              <img src="https://i.ytimg.com/vi/y4WerNJ5rsw/mqdefault.jpg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">House Nation</span>
+            <span class="meta">2021 · YouTube</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.youtube.com/watch?v=u8JBEsKVgvU" aria-label="Cutwater playlist Vol. 3 on YouTube">
+            <span class="music-art">
+              <img src="https://i.ytimg.com/vi/u8JBEsKVgvU/mqdefault.jpg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">Cutwater playlist Vol. 3</span>
+            <span class="meta">2021 · YouTube</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.youtube.com/watch?v=imiVRIJqKuQ" aria-label="Cutwater playlist Vol. 1 on YouTube">
+            <span class="music-art">
+              <img src="https://i.ytimg.com/vi/imiVRIJqKuQ/mqdefault.jpg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">Cutwater playlist Vol. 1</span>
+            <span class="meta">2021 · YouTube</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.mixcloud.com/minzwon/sunset-in-jeju/" aria-label="Sunset in Jeju on Mixcloud">
+            <span class="music-art">
+              <img src="https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/6/e/4/8/058b-6e4c-4891-a80a-acbf805d0165" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">Sunset in Jeju</span>
+            <span class="meta">2020 · Mixcloud</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.mixcloud.com/minzwon/a-study-for-the-dancing-bear/" aria-label="A study for the dancing bear on Mixcloud">
+            <span class="music-art">
+              <img src="https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/6/2/5/d/3b97-b508-4560-ae81-683003dc791a" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">A study for the dancing bear</span>
+            <span class="meta">2018 · Mixcloud</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://www.mixcloud.com/minzwon/estatesummer_minzw-90min-mix/" aria-label="Estate on Mixcloud">
+            <span class="music-art">
+              <img src="https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/6/5/2/2/7237-b4bd-4217-baa4-182571bbf295.jpeg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">Estate</span>
+            <span class="meta">2014 · Mixcloud</span>
+          </a>
+        </li>
+        <li>
+          <a class="music-card" href="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/105181731&amp;auto_play=true" aria-label="Orion summer on SoundCloud">
+            <span class="music-art">
+              <img src="https://i1.sndcdn.com/artworks-000207773996-avrb5v-t500x500.jpg" loading="lazy" width="320" height="180" alt="">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </span>
+            <span class="music-title">Orion summer</span>
+            <span class="meta">2013 · SoundCloud</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
-
